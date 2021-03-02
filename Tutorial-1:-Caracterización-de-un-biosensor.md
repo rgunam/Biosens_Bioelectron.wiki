@@ -1,0 +1,14 @@
+# Limite de Detección
+
+## Objetivo
+
+Comprender, de forma práctica, los conceptos fundamentales de un biosensor:
+* Curva de calibración
+* Sensibilidad
+* Límite de detección
+
+### Planteamiento del problema:
+Se tiene un biosensor para conteo celular cuyo mecanismo de transducción se basa en la medición de impedancia eléctrica. Como resultado, el biosensor arroja una función de distribución, cuyos valores pico (o máximos) están relacionados con el numero de células en un electrolito. Obtener la caracterización del sensor. 
+
+### Paso 1: Obtención de los datos
+Las mediciones se encuentran en el siguiente archivo con extensión .csv (_comma separated values_). 
