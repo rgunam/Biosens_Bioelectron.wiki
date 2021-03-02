@@ -112,3 +112,7 @@ Anota el valor de dicha variable para ambos casos.
 
 Obtén, para cada caso, en una misma figura la gráfica de los datos `peaks` vs `C` y del polinomio de ajuste.
 
+5. Verificando el punto anterior, es claro que todo el conjunto de datos no puede ser correctamente representado por una función de transferencia lineal. Por ello, podemos acotar el rango de los datos y trabajar sobre una región lineal. Entonces, cambia el contenido de los vectores `peaks` vs `C` tal que la concentración de 0 células ya no esté presente.
+
+Repite el paso 4, pero solo considerando la Opción 2.
+
