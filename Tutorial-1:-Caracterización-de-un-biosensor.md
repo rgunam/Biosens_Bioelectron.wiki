@@ -66,4 +66,7 @@ legend('1500', '1200', '900', '700', '500', '250','0');
 ```
 
 Como resultado obtendremos una gráfica similar a la siguiente
+
 ![](https://github.com/rgunam/Biosens_Bioelectron/blob/master/img/plot_z.png)
+
+En donde, es posible observar como la magnitud de la impedancia (eje vertical) disminuye como función del número de células. 
