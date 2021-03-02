@@ -105,5 +105,10 @@ plot(C,Z_peaks,'o')
    * Opción 2: Ajusta los datos a un polinomio de primer grado.
 
 ¿Cuál de las opciones anteriores describe mejor a los datos? 
+
 ¿Qué variable nos permite cuantificar lo anterior?
+
 Anota el valor de dicha variable para ambos casos.
+
+Obtén, para cada caso, en una misma figura la gráfica de los datos `peaks` vs `C` y del polinomio de ajuste.
+
