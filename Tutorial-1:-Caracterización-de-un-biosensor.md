@@ -91,4 +91,19 @@ peaks = [max(Z1) ...  max(Z7)];
 C = [1500 1300 1200 1000 800 600 0];
 ```
 
-3. Finalmente, graficamos 
+3. Graficamos los vectores `peaks`(variable dependiente) vs `C`(variable independiente)
+
+```MATLAB
+figure
+plot(C,Z_peaks,'o')
+```
+¿Qué tendencia muestran los datos?
+
+
+4. De acuerdo con tu respuesta a la pregunta anterior, podemos obtener una función de transferencia que describa la relación `peaks` vs `C`.
+   * Opción 1: Ajusta los datos a un polinomio de segundo grado.
+   * Opción 2: Ajusta los datos a un polinomio de primer grado.
+
+¿Cuál de las opciones anteriores describe mejor a los datos? 
+¿Qué variable nos permite cuantificar lo anterior?
+Anota el valor de dicha variable para ambos casos.
