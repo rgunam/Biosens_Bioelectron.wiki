@@ -77,9 +77,18 @@ En donde, es posible observar como la magnitud de la impedancia (eje vertical) d
 En MATLAB, podemos realizarlo con el siguiente comando 
 
 ```MATLAB
-max_Z1 = max(Z1);
+max(Z1);
 ```
-En donde la variable `max_Z1` almacena el valor pico de la medición Z1. Entonces, es necesario realizar lo mismo para las 6 mediciones restantes, tal que, tengamos 7 variables `max_Zx` en donde `x` es un número del 1 al 7.
+En donde la variable `max_Z1` almacena el valor pico de la medición Z1. Entonces, es necesario realizar lo mismo para las 6 mediciones restantes, y almacenar los resultados en un vector `peaks` con 7 elementos `max(Zx)` en donde `x` es un número del 1 al 7.
 
+```MATLAB
+peaks = [max(Z1) ...  max(Z7)];
+```
 
+2. Ahora, es necesario construir un vector `C` que contenga la concentración de células de la siguiente manera
 
+```MATLAB
+C = [1500 1300 1200 1000 800 600 0];
+```
+
+3. Finalmente, graficamos 
