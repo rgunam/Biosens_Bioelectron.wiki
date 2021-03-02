@@ -15,3 +15,6 @@ Las mediciones se encuentran en el siguiente archivo, descargar [Aquí](https://
 
 El archivo es una hoja de cálculo con extensión .xlsx. con la siguiente estructura: 
 ![](https://github.com/rgunam/Biosens_Bioelectron/blob/master/img/header.PNG)
+
+En donde la primera columna corresponde a la frecuencia de un campo eléctrico aplicado, mientras que las columnas restantes Z1,Z2,...,Z7 corresponden a 7 mediciones de impedancia, en cada frecuencia de la columna 1, y cada columna está asociada a una concentración diferente de células de acuerdo con la siguiente tabla:
+![](https://github.com/rgunam/Biosens_Bioelectron/blob/master/img/tabla_cels.PNG)
