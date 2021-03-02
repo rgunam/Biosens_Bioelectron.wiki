@@ -12,4 +12,6 @@ Se tiene un biosensor para conteo celular cuyo mecanismo de transducción se bas
 
 ### Paso 1: Obtención de los datos
 Las mediciones se encuentran en el siguiente archivo, descargar [Aquí](https://github.com/rgunam/Biosens_Bioelectron/blob/main/data/data_Z_Biosens.xlsx).
-El archivo es una hoja de cálculo con extensión .xlsx. 
+
+El archivo es una hoja de cálculo con extensión .xlsx. con la siguiente estructura: 
+![](https://github.com/rgunam/Biosens_Bioelectron/blob/master/img/header.PNG)
