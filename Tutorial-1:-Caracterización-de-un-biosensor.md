@@ -10,11 +10,57 @@ Comprender, de forma práctica, los conceptos fundamentales de un biosensor:
 ### Planteamiento del problema:
 Se tiene un biosensor para conteo celular cuyo mecanismo de transducción se basa en la medición de impedancia eléctrica. Como resultado, el biosensor arroja una función de distribución, cuyos valores pico (o máximos) están relacionados con el numero de células en un electrolito. Obtener la caracterización del sensor. 
 
-### Paso 1: Obtención de los datos
+### Paso 1: Datos de mediciones
 Las mediciones se encuentran en el siguiente archivo, descargar [Aquí](https://github.com/rgunam/Biosens_Bioelectron/blob/main/data/data_Z_Biosens.xlsx).
 
 El archivo es una hoja de cálculo con extensión .xlsx. con la siguiente estructura: 
 ![](https://github.com/rgunam/Biosens_Bioelectron/blob/master/img/header.PNG)
 
 En donde la primera columna corresponde a la frecuencia de un campo eléctrico aplicado, mientras que las columnas restantes Z1,Z2,...,Z7 corresponden a 7 mediciones de impedancia, en cada frecuencia de la columna 1, y cada columna está asociada a una concentración diferente de células de acuerdo con la siguiente tabla:
+
 ![](https://github.com/rgunam/Biosens_Bioelectron/blob/master/img/tabla_cels.PNG)
+
+Es decir, cada columna corresponde a una medición en un intervalo de frecuencias, para cada concentración.
+
+### Paso 2: Análisis visual de los datos
+
+Para graficar leer los datos de las mediciones y graficarlos, podemos leer el archivo de mediciones con el siguiente código de MATLAB
+
+```MATLAB
+clear all
+close all
+clc
+
+% Lee datos de una hoja de cálculo
+data = readtable('data_Z_Biosens.xlsx');
+
+%Extrae la primera columa directamente con el encabezado de la hoja de
+%cálculo (Frecuencia) y almacena en la variable frec
+
+frec=data.Frecuencia;
+
+%Extrae las columnas subsecuentes de acuerdo con el encabezado de la hoja
+% de cálculo
+
+Z1 = data.Z1;
+Z2 = data.Z2;
+Z3 = data.Z3;
+Z4 = data.Z4;
+Z5 = data.Z5;
+Z6 = data.Z6;
+Z7 = data.Z7;
+
+%Grafica los datos
+figure
+semilogx(frec,Z1)
+hold on
+semilogx(frec,Z2)
+semilogx(frec,Z3)
+semilogx(frec,Z4)
+semilogx(frec,Z5)
+semilogx(frec,Z6)
+semilogx(frec,Z7)
+ylabel('Z (\Omega)')
+xlabel('\tau (s)')
+legend('1500', '1200', '900', '700', '500', '250','0');
+```
