@@ -70,3 +70,16 @@ Como resultado obtendremos una gráfica similar a la siguiente
 ![](https://github.com/rgunam/Biosens_Bioelectron/blob/master/img/plot_z.png)
 
 En donde, es posible observar como la magnitud de la impedancia (eje vertical) disminuye como función del número de células. 
+
+### Paso 3: Curva de calibración
+
+1. Primero, es necesario trabajar con las variables del fragmento de código anterior, para obtener el valor pico o máximo de cada medición de impedancia. 
+En MATLAB, podemos realizarlo con el siguiente comando 
+
+```MATLAB
+max_Z1 = max(Z1);
+```
+En donde la variable `max_Z1` almacena el valor pico de la medición Z1. Entonces, es necesario realizar lo mismo para las 6 mediciones restantes, tal que, tengamos 7 variables `max_Zx` en donde `x` es un número del 1 al 7.
+
+
+
