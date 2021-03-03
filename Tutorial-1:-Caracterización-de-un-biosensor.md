@@ -104,12 +104,18 @@ plot(C,peaks,'o')
 La función para hacerlo en Matlab es 
 ```MATLAB
 [y_pred_nonlin,stats_nonlin] = fit(C,peaks,'poly2'); %y_pred_nonlin => función ajustada ; stas_nonlin => resultados (R^2, SSE, RMSE)
+% coeficientes del polinomio
+b1 = y_pred_nonlin.p1;
+b2 = y_pred_nonlin.p2;
+b3 = y_pred_nonlin.p3;
 ```
    * Opción 2: Ajusta los datos a un polinomio de primer grado.
 
 La función para hacerlo en Matlab es 
 ```MATLAB
 [y_pred_lin,stats_lin] = fit(C,peaks,'poly1');%y_pred_lin => función ajustada ; stas_lin => resultados (R^2, SSE, RMSE)
+m = y_pred_lin.p1; %pendiente
+b = y_pred_lin.p2; %ordenada al origen
 ```
 
 ¿Cuál de las opciones anteriores describe mejor a los datos? 
@@ -146,3 +152,11 @@ Finalmente, para obtener el LOD es necesario emplear la siguiente ecuación
 
 
 donde _m_ es la pendiente de la curva de calibración y _sigma e_ es el valor `se` calculado anteriormente.
+¿Qué unidades tiene el LoD?
+
+
+***
+ ## ACTIVIDAD 
+Seguir el tutorial paso a paso, responder a las preguntas planteadas, y obtener las gráficas y cálculos solicitados.
+
+**Fecha de entrega:** Lunes 8 de marzo de 2021, a través de la plataforma Teams.
