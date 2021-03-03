@@ -102,26 +102,46 @@ plot(C,peaks,'o')
 
 4. De acuerdo con tu respuesta a la pregunta anterior, podemos obtener una función de transferencia que describa la relación `peaks` vs `C`.
    * Opción 1: Ajusta los datos a un polinomio de segundo grado.
-La función para hacerlo en Matlab es 
-```MATLAB
-[y_pred_nonlin,stats_nonlin] = fit(C,peaks,'poly2');
-```
 
-   * Opción 2: Ajusta los datos a un polinomio de primer grado.
 La función para hacerlo en Matlab es 
 ```MATLAB
-[y_pred_lin,stats_lin] = fit(C,peaks,'poly1');
+[y_pred_nonlin,stats_nonlin] = fit(C,peaks,'poly2'); %y_pred_nonlin => función ajustada ; stas_nonlin => resultados (R^2, SSE, RMSE)
+```
+   * Opción 2: Ajusta los datos a un polinomio de primer grado.
+
+La función para hacerlo en Matlab es 
+```MATLAB
+[y_pred_lin,stats_lin] = fit(C,peaks,'poly1');%y_pred_lin => función ajustada ; stas_lin => resultados (R^2, SSE, RMSE)
 ```
 
 ¿Cuál de las opciones anteriores describe mejor a los datos? 
 
 ¿Qué variable nos permite cuantificar lo anterior?
 
-Anota el valor de dicha variable para ambos casos.
+Anota el valor de dicha variable para ambos casos.  (Para obtenerlo ejecuta, p.ejemplo: stats_lin.sse);
 
 Obtén, para cada caso, en una misma figura la gráfica de los datos `peaks` vs `C` y del polinomio de ajuste.
 
 5. Verificando el punto anterior, es claro que todo el conjunto de datos no puede ser correctamente representado por una función de transferencia lineal. Por ello, podemos acotar el rango de los datos y trabajar sobre una región lineal. Entonces, cambia el contenido de los vectores `peaks` vs `C` tal que la concentración de 0 células ya no esté presente.
 
 Repite el paso 4, pero solo considerando la Opción 2.
+
+### Paso 4: Sensibilidad
+Con el punto 5 del Paso anterior, calcula la sensibilidad del sensor (i.e. solo para el rango lineal).
+
+Recuerda que la sensibilidad tiene unidades de variable dependiente/variable independiente.
+
+### Paso 6: Limite de Detección
+Con la curva de calibración (solo para el rango lineal), calcula el límite de detección del sensor.
+
+Para calcularlo debes obtener la desviación estándar de la regresión dada por el siguiente fragmento de código
+
+```MATLAB
+alpha = 0.95; % 95% para intervalos de confianza
+ci = confint(y_pred_lin, alpha); %Intervalos de confianza al 95%
+t = tinv((1+alpha)/2, stats_lin.dfe); %distribución normal
+se = (ci(2,:)-ci(1,:)) ./ (2*t)  % Desviación estándar ó Error estándar
+```
+
+
 
