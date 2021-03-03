@@ -88,21 +88,30 @@ peaks = [max(Z1) ...  max(Z7)];
 2. Ahora, es necesario construir un vector `C` que contenga la concentración de células de la siguiente manera
 
 ```MATLAB
-C = [1500 1300 1200 1000 800 600 0];
+C = [1500; 1300; 1200; 1000; 800; 600; 0]; %vector columna
 ```
 
 3. Graficamos los vectores `peaks`(variable dependiente) vs `C`(variable independiente)
 
 ```MATLAB
 figure
-plot(C,Z_peaks,'o')
+plot(C,peaks,'o')
 ```
 ¿Qué tendencia muestran los datos?
 
 
 4. De acuerdo con tu respuesta a la pregunta anterior, podemos obtener una función de transferencia que describa la relación `peaks` vs `C`.
    * Opción 1: Ajusta los datos a un polinomio de segundo grado.
+La función para hacerlo en Matlab es 
+```MATLAB
+[y_pred_nonlin,stats_nonlin] = fit(C,peaks,'poly2');
+```
+
    * Opción 2: Ajusta los datos a un polinomio de primer grado.
+La función para hacerlo en Matlab es 
+```MATLAB
+[y_pred_lin,stats_lin] = fit(C,peaks,'poly1');
+```
 
 ¿Cuál de las opciones anteriores describe mejor a los datos? 
 
