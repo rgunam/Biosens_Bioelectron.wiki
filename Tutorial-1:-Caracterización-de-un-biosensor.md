@@ -157,6 +157,7 @@ donde _m_ es la pendiente de la curva de calibración y _sigma e_ es el valor `s
 
 ***
  ## ACTIVIDAD 
-Seguir el tutorial paso a paso, responder a las preguntas planteadas, y obtener las gráficas y cálculos solicitados.
+Seguir el tutorial paso a paso, responder a las preguntas planteadas, y obtener las gráficas y cálculos solicitados. 
+Incluir todo en un solo documento .pdf incluyendo los puntos anteriores y discutiendo todos los resultados de forma clara y concisa.
 
 **Fecha de entrega:** Lunes 8 de marzo de 2021, a través de la plataforma Teams.
