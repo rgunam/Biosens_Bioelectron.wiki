@@ -1,5 +1,3 @@
-# Limite de Detección
-
 ## Objetivo
 
 Comprender, de forma práctica, los conceptos fundamentales de un biosensor:
