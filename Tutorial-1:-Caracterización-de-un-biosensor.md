@@ -131,7 +131,7 @@ Con el punto 5 del Paso anterior, calcula la sensibilidad del sensor (i.e. solo 
 
 Recuerda que la sensibilidad tiene unidades de variable dependiente/variable independiente.
 
-### Paso 6: Limite de Detección
+### Paso 6: Limite de Detección (LOD)
 Con la curva de calibración (solo para el rango lineal), calcula el límite de detección del sensor.
 
 Para calcularlo debes obtener la desviación estándar de la regresión dada por el siguiente fragmento de código
@@ -142,6 +142,9 @@ ci = confint(y_pred_lin, alpha); %Intervalos de confianza al 95%
 t = tinv((1+alpha)/2, stats_lin.dfe); %distribución normal
 se = (ci(2,:)-ci(1,:)) ./ (2*t)  % Desviación estándar ó Error estándar
 ```
+Finalmente, para obtener el LOD es necesario emplear la siguiente ecuación
+
+![](https://github.com/rgunam/Biosens_Bioelectron/blob/master/img/LOD.PNG)
 
 
-
+donde _m_ es la pendiente de la curva de calibración y _sigma e_ es el valor `se` calculado anteriormente.
